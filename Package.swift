@@ -26,7 +26,7 @@ let package = Package(
     ],
     
     targets: [
-        .binaryTarget(name: "AWSDK", url: "https://github.com/euc-releases/iOS-WorkspaceONE-SDK/releases/download/26.09.0/AWSDK.xcframework.zip", checksum:"4e06e1617a612fe38ca650f92dcd6986a392636715c16cb9ded13fcd76eefd98"),
+        .binaryTarget(name: "AWSDK", url: "https://github.com/euc-releases/iOS-WorkspaceONE-SDK/releases/download/26.09.1/AWSDK.xcframework.zip", checksum:"064392dbf32bcd424515bb1194f35ffcf9c9ee3c89e9a5b8378773d580735258"),
         .target(name: "CryptoSDK",
                 dependencies: [.product(name: "WS1CryptoSDK", package: "ws1-crypto-sdk")]
                )
